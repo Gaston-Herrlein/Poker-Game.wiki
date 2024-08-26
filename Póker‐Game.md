@@ -6,7 +6,7 @@
 * [Implementación de la IA](https://github.com/Gaston-Herrlein/Poker-Game/wiki/P%C3%B3ker%E2%80%90Game#implementaci%C3%n-de-la-ia)
 * [Estrategia de Pruebas](https://github.com/Gaston-Herrlein/Poker-Game/wiki/P%C3%B3ker%E2%80%90Game#estrategia-de-pruebas)
 * [Despliegue y mantenimiento](https://github.com/Gaston-Herrlein/Poker-Game/wiki/P%C3%B3ker%E2%80%90Game#despliegue-y-mantenimiento)
-* [Conclusion](https://github.com/Gaston-Herrlein/Poker-Game/wiki/P%C3%B3ker%E2%80%90Game#consion)
+* [Conclusion](https://github.com/Gaston-Herrlein/Poker-Game/wiki/P%C3%B3ker%E2%80%90Game#conclusion)
 
 ## Introducción
 ## Arquitectura del Proyecto
