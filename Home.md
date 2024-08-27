@@ -9,11 +9,24 @@
 * [Conclusion](https://github.com/Gaston-Herrlein/Poker-Game/wiki/P%C3%B3ker%E2%80%90Game#conclusion)
 
 ## Introducción
-Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. Lorem Ipsum ha sido el texto de relleno estándar de las industrias desde el año 1500, cuando un impresor (N. del T. persona que se dedica a la imprenta) desconocido usó una galería de textos y los mezcló de tal manera que logró hacer un libro de textos especimen. No sólo sobrevivió 500 años, sino que tambien ingresó como texto de relleno en documentos electrónicos, quedando esencialmente igual al original. Fue popularizado en los 60s con la creación de las hojas "Letraset", las cuales contenian pasajes de Lorem Ipsum, y más recientemente con software de autoedición, como por ejemplo Aldus PageMaker, el cual incluye versiones de Lorem Ipsum.
+Este proyecto surge de la necesidad de poner en práctica todo lo aprendido sobre el lenguaje Java, aplicando los principios SOLID y las mejores prácticas de programación. Quería enfrentarme a un desafío que realmente pusiera a prueba mis habilidades, y así nació la idea de desarrollar un juego de póker para un solo jugador.
+
+El juego comienza con una primera ronda en la que el jugador se enfrenta a cuatro bots, cada uno con un nivel de dificultad aleatorio (fácil, medio, difícil). Durante esta fase, se recopilan las jugadas del usuario para entrenar una inteligencia artificial, que luego asumirá el rol de jefe final.
+
+Para llevar a cabo este proyecto, fue necesario investigar y aplicar diversos patrones de diseño, lo que me permitió modelar de manera efectiva las interfaces y clases que representan a los jugadores, las cartas, el mazo, el estado del juego, entre otros elementos. Este proceso de diseño fue el primer paso crucial, aunque, como en todo desarrollo, con el tiempo he identificado áreas que podrían mejorarse respecto al diseño inicial.
+
+En la siguiente sección, proporcionaré una explicación detallada de cada componente del proyecto.
+
 ## Arquitectura del Proyecto
+
 ## Fundamentos de Diseño
+
 ## Descripción de Clases e Interfaces Principales
+
 ## Implementación de la IA
+
 ## Estrategia de Pruebas
+
 ## Despliegue y mantenimiento
+
 ## Conclusion
